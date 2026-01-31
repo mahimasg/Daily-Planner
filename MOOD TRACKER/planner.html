@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner | My Life Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">My Organiser</a>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="planner.html" class="active">Planner</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Daily Planner</h2>
+
+        <div class="card">
+            <form id="planner-form">
+                <div class="form-group">
+                    <label for="mood-select">How are you feeling today?</label>
+                    <select id="mood-select">
+                        <option value="Happy">Happy 😊</option>
+                        <option value="Normal">Normal 😐</option>
+                        <option value="Sad">Sad 😔</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="task-input">Add today's tasks</label>
+                    <input type="text" id="task-input" placeholder="What needs to be done?">
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Save Day</button>
+            </form>
+
+            <div class="results-section" style="display: none;">
+                <p><strong>Today's Mood:</strong> <span id="selected-mood-display" class="mood-badge"></span></p>
+                <ul id="task-list" class="task-list">
+                    <!-- Tasks will appear here -->
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

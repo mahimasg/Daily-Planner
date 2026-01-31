@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goals & Notes | My Life Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">My Organiser</a>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="planner.html">Planner</a></li>
+                    <li><a href="goals.html" class="active">Goals</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">My Goals & Notes</h2>
+
+        <div class="card">
+            <form id="goals-form">
+                <div class="form-group">
+                    <label for="notes-textarea">Write your goals, thoughts, or notes here:</label>
+                    <textarea id="notes-textarea" rows="8" placeholder="Dream big, plan well..."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Save Note</button>
+            </form>
+
+            <div id="saved-notes-display">
+                <!-- Notes will appear here -->
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
